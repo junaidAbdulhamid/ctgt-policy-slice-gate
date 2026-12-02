@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Policy Slice Gate</title><style>
+*{box-sizing:border-box} body{margin:0;background:#101522;color:#f4f5ff;font:18px system-ui} main{max-width:1040px;margin:auto;padding:47px 30px}
+.eyebrow{font:700 14px monospace;letter-spacing:.13em;color:#9faeff}h1{font-size:clamp(35px,6vw,65px);margin:12px 0}p{line-height:1.5;color:#bec7d9}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:14px;margin:30px 0}.stat{border-radius:14px;border:1px solid #495473;padding:15px 19px;background:#1d263b}.stat b{display:block;font-size:36px}
+.scroll{overflow:auto}table{border-collapse:collapse;width:100%;background:#1b2337;min-width:630px}td,th{padding:15px;text-align:left;border-bottom:1px solid #394460}caption{text-align:left;font-weight:bold;margin-bottom:9px}
+.FAIL{color:#ff9fa5}.PASS{color:#a6ebc6}.REVIEW{color:#ffda87} small{color:#bfc8da;line-height:1.4;display:block;margin-top:14px}
+</style><main><div class="eyebrow">INDEPENDENT PROTOTYPE / SYNTHETIC DEMO</div>
+<h1>Policy Slice Gate</h1><p>Would this release meet the error budget in every required slice?</p>
+<div class="stats"><div class="stat">Baseline accuracy<b>99.0%</b></div>
+<div class="stat">Candidate accuracy<b>99.8%</b></div>
+<div class="stat">Release verdict<b class="FAIL">FAIL</b></div></div>
+<div class="scroll"><table><caption>1,000 matched labeled cases</caption><thead><tr>
+<th scope="col">Eval slice</th><th scope="col">Baseline errors</th><th scope="col">Candidate errors</th>
+<th scope="col">95% upper bound</th><th scope="col">Budget</th><th scope="col">Verdict</th></tr></thead><tbody><tr><th>Exception escalations</th><td>0/20</td><td>2/20</td><td>26.2%</td><td>5.0%</td><td class="FAIL">FAIL</td></tr><tr><th>Routine requests</th><td>10/980</td><td>0/980</td><td>0.3%</td><td>1.0%</td><td class="PASS">PASS</td></tr></tbody></table></div>
+<small>PASS requires the candidate’s one-sided Wilson upper bound to meet the slice budget. REVIEW means evidence is insufficient. Limits are per slice, not simultaneous guarantees. Aggregate accuracy is descriptive only.</small>
+</main></html>

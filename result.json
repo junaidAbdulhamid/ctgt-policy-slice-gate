@@ -1,0 +1,26 @@
+{
+  "status": "FAIL",
+  "total": 1000,
+  "baseline_accuracy": 0.99,
+  "candidate_accuracy": 0.998,
+  "slices": [
+    {
+      "slice": "Exception escalations",
+      "cases": 20,
+      "baseline_errors": 0,
+      "candidate_errors": 2,
+      "upper": 0.2616630463268668,
+      "budget": 0.05,
+      "status": "FAIL"
+    },
+    {
+      "slice": "Routine requests",
+      "cases": 980,
+      "baseline_errors": 10,
+      "candidate_errors": 0,
+      "upper": 0.00275315782241926,
+      "budget": 0.01,
+      "status": "PASS"
+    }
+  ]
+}
